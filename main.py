@@ -2,13 +2,17 @@ import os
 from pathlib import Path
 
 LINE = (
-    "1) Scoop out and set aside 2 cups of the salty soup. "
-    "2) Add 3 cups of water, 2 peeled potatoes in chunks and a chopped onion. "
-    "3) Simmer 12 minutes and taste. "
-    "4) Stir in 1 teaspoon of sugar and a splash of vinegar. "
-    "5) If still salty, swirl in half a cup of milk and warm gently. "
-    "Why it works: more liquid spreads the same salt thinner, "
-    "and acid and sweetness make the rest taste milder."
+    "1) Ladle out and set aside 2 cups of the salty soup. "
+    "2) Add 3 cups of plain water, 2 peeled potatoes cut in chunks and "
+    "1 cup of chopped carrots or cabbage. "
+    "3) Simmer 12 minutes, then taste: the salt is now spread across far "
+    "more soup. "
+    "4) Stir in 1 teaspoon of sugar and 1 tablespoon of vinegar or lemon "
+    "juice to balance what saltiness you still notice. "
+    "5) If it is still sharp, swirl in 1/2 cup of milk or cream and warm "
+    "2 minutes without boiling. "
+    "Why it works: dilution lowers the salt in every spoonful, and acid "
+    "plus a little sweetness make the remainder taste milder."
 )
 
 
